@@ -1,5 +1,5 @@
 NAME="libsodium"
-VERSION=1.0.18
+VERSION=1.0.20
 RELEASE=1
 CATEGORY="Libs"
 SUMMARY="Sodium crypto library"
@@ -8,11 +8,11 @@ decryption, signatures, password hashing and more.  It is a portable,
 cross-compilable, installable, packageable fork of NaCl, with a compatible
 API, and an extended API to improve usability even further."
 HOMEPAGE="https://download.libsodium.org/doc/"
-SRC_URI="https://download.libsodium.org/libsodium/releases/old/libsodium-${VERSION}.tar.gz"
+SRC_URI="https://download.libsodium.org/libsodium/releases/libsodium-${VERSION}.tar.gz"
 
-PKG_NAMES="libsodium23 libsodium-common libsodium-devel"
-libsodium23_REQUIRES="libsodium-common"
-libsodium23_CONTENTS="usr/bin/cygsodium-23.dll"
+PKG_NAMES="libsodium26 libsodium-common libsodium-devel"
+libsodium26_REQUIRES="libsodium-common"
+libsodium26_CONTENTS="usr/bin/cygsodium-26.dll"
 libsodium_common_CONTENTS="usr/share/doc/"
 libsodium_devel_CONTENTS="usr/include/sodium* usr/lib/libsodium.dll.a usr/lib/pkgconfig/libsodium.pc"
 
