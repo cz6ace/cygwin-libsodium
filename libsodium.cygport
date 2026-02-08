@@ -8,7 +8,7 @@ decryption, signatures, password hashing and more.  It is a portable,
 cross-compilable, installable, packageable fork of NaCl, with a compatible
 API, and an extended API to improve usability even further."
 HOMEPAGE="https://download.libsodium.org/doc/"
-SRC_URI="https://download.libsodium.org/libsodium/releases/libsodium-${VERSION}.tar.gz"
+SRC_URI="https://download.libsodium.org/libsodium/releases/old/libsodium-${VERSION}.tar.gz"
 
 PKG_NAMES="libsodium23 libsodium-common libsodium-devel"
 libsodium23_REQUIRES="libsodium-common"
